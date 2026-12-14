@@ -358,6 +358,6 @@ function downloadSessionCSV(){
 }
 
 function restart(){prepareGame(true);}
-(function init(){renderSchools();try{const p=JSON.parse(localStorage.getItem("interviewProfile"));if(p){if(p.policy&&!p.schoolFeatures)p.schoolFeatures=p.policy;for(const k of Object.keys(p))if($(k))$(k).value=p[k];}}catch(e){}})();
+(function init(){renderSchools();try{const p=JSON.parse(localStorage.getItem("interviewProfile"));if(p){if(p.policy&&!p.schoolFeatures)p.schoolFeatures=p.policy;for(const k of Object.keys(p))if($(k))$(k).value=p[k];if(p.name&&$("student"))$("student").value=p.name;}}catch(e){}})();
 </script>
 </body></html>
